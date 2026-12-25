@@ -8,8 +8,7 @@ export type Settings = {
 export type CompleteSettings = { repository: Repository; token: string };
 
 export type SaveResult =
-  | { ok: true }
-  | { ok: false; reason: "invalid-repository" };
+  { ok: true } | { ok: false; reason: "invalid-repository" };
 
 // GitHub username rules: alphanumerics and single hyphens, not at either end.
 const OWNER = /^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/;
