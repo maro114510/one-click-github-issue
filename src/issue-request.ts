@@ -1,9 +1,7 @@
 export type Settings = { owner: string; name: string; token: string };
 export type Page = { title: string; url: string };
 export type Outcome =
-  | { kind: "created" }
-  | { kind: "unauthorized" }
-  | { kind: "failure" };
+  { kind: "created" } | { kind: "unauthorized" } | { kind: "failure" };
 
 const MAX_TITLE_UNITS = 256;
 const ELLIPSIS = "…";
